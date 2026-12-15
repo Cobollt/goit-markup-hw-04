@@ -1,0 +1,30 @@
+.footer {
+  background-color: var(--dark);
+  padding: 100px 0;
+}
+
+.footer .logo {
+  text-decoration: none;
+  color: var(--light);
+  font-family: "raleway", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.33;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  display: inline-block;
+  margin-bottom: 16px;
+}
+
+.footer .logo .web {
+  color: var(--primary-brand);
+}
+
+.footer .text {
+  color: var(--light);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  max-width: 264px;
+}

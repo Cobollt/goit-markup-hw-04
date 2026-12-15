@@ -1,0 +1,51 @@
+.team {
+  background-color: var(--light);
+}
+
+.team .listCard {
+  display: flex;
+  gap: 24px;
+}
+
+.team .container > .title {
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 1.11;
+  letter-spacing: 0.02em;
+  text-align: center;
+  color: var(--dark);
+  margin-bottom: 72px;
+}
+
+.team .card {
+  background-color: var(--white-background);
+  width: calc((100% - 72px) / 4);
+  border-radius: 0 0 4px 4px;
+}
+
+.team .imageCard {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.team .textContainer {
+  text-align: center;
+  padding: 32px 16px;
+}
+
+.team .textContainer > .title {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  color: var(--dark);
+  margin-bottom: 8px;
+}
+
+.team .textContainer > .text {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+}

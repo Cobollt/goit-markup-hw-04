@@ -1,0 +1,52 @@
+.portfolio {
+  background-color: var(--white-background);
+}
+
+.portfolio .listCard {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 48px 24px;
+  width: 100%;
+}
+
+.portfolio .card {
+  width: calc((100% - 48px) / 3);
+}
+
+.portfolio .container > .title {
+  color: var(--dark);
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 1.111;
+  letter-spacing: 0.02em;
+  text-align: center;
+  margin-bottom: 72px;
+}
+
+.portfolio .imageCard {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.portfolio .textContainer {
+  border: 1px solid #e7e9fc;
+  border-top: none;
+  padding: 32px 16px;
+}
+
+.portfolio .textContainer > .title {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  color: var(--dark);
+  margin-bottom: 8px;
+}
+
+.portfolio .textContainer .text {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+}
