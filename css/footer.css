@@ -65,19 +65,13 @@
 
 .footer .link:hover,
 .footer .link:focus {
-  background-color: var(--light);
+  background-color: var(--success);
 }
 
 .footer .icon {
   fill: var(--light);
   position: absolute;
-  top: 12px;
-  left: 12px;
-  scale: 1.5;
+  top: 8px;
+  left: 8px;
   transition: fill 250ms cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-.footer .link:hover .icon,
-.footer .link:focus .icon {
-  fill: var(--primary-brand);
 }
